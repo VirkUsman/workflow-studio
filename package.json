@@ -21,7 +21,6 @@
   "author": "",
   "license": "MIT",
   "type": "module",
-  "type": "commonjs",
   "dependencies": {
     "bullmq": "^6.7.10",
     "drizzle-orm": "^0.45.4",

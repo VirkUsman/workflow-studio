@@ -1,0 +1,29 @@
+:root { --bg:#f8fafc; --fg:#0f172a; --muted:#64748b; --line:#cbd5e1; --accent:#2563eb; --panel:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0b1220; --fg:#e2e8f0; --muted:#94a3b8; --line:#334155; --accent:#60a5fa; --panel:#111a2e; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
+main { padding: 16px 24px 48px; max-width: 1400px; margin: 0 auto; }
+.nav { display:flex; gap:20px; align-items:center; padding:12px 24px; border-bottom:1px solid var(--line); background:var(--panel); }
+.nav a, a { color: var(--accent); text-decoration: none; }
+button, .btn, input, select, textarea { font: inherit; color: var(--fg); background: var(--panel); border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
+button { cursor:pointer; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+button.primary, .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); display:inline-block; }
+.toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.spacer { flex:1; }
+.hint, .muted { color: var(--muted); }
+.ok { color:#16a34a; } .errs { color:#dc2626; padding-left:18px; }
+.editor-body { display:grid; grid-template-columns: 1fr 300px; gap:16px; align-items:start; }
+@media (max-width: 900px) { .editor-body { grid-template-columns: 1fr; } }
+.canvas-wrap { border:1px solid var(--line); border-radius:8px; background:var(--panel); overflow:auto; }
+.canvas { display:block; touch-action:none; user-select:none; }
+.node-rect { fill: var(--panel); }
+.node-rect.st-succeeded { fill:#dcfce7; } .node-rect.st-running { fill:#dbeafe; } .node-rect.st-queued { fill:#fef9c3; }
+.node-rect.st-dead { fill:#fee2e2; } .node-rect.st-skipped { fill:#e2e8f0; } .node-rect.st-pending { fill: var(--panel); }
+.node-title { font-size:14px; font-weight:600; fill:#0f172a; } .node-sub { font-size:12px; fill:#475569; }
+.port { fill:#fff; stroke:#475569; stroke-width:2; cursor:crosshair; } .port:hover { fill:var(--accent); } .port-active { fill:var(--accent); }
+.side { border:1px solid var(--line); border-radius:8px; padding:12px 16px; background:var(--panel); }
+.side h3 { margin:12px 0 6px; font-size:14px; }
+.form { display:grid; gap:8px; } .form label { display:grid; gap:2px; font-size:13px; color:var(--muted); }
+.table { width:100%; border-collapse:collapse; } .table th, .table td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+.actions { display:flex; gap:6px; } pre { background:var(--panel); border:1px solid var(--line); padding:10px; border-radius:6px; overflow:auto; }

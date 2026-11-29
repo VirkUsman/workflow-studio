@@ -222,6 +222,10 @@ export class Engine {
     return w;
   }
 
+  ping() {
+    return this.connections[0].ping();
+  }
+
   async close() {
     await Promise.all(this.workers.map((w) => w.close()));
     await this.queue.close();
